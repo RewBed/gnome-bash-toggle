@@ -1,0 +1,8 @@
+{
+  "name": "bash-toggle",
+  "description": "Toggle bash command",
+  "uuid": "bash-toggle@rewbed.ru",
+  "shell-version": [
+    "46"
+  ]
+}
